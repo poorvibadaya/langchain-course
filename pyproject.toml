@@ -9,6 +9,7 @@ dependencies = [
     "isort>=7.0.0",
     "langchain>=1.0.4",
     "langchain-gemini>=0.1.1",
+    "langchain-ollama>=0.3.6",
     "langchain-openai>=1.0.2",
     "python-dotenv>=1.2.1",
 ]
